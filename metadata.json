@@ -1,0 +1,10 @@
+{
+  "name": "CSAA",
+  "description": "Staff Attendance App - Clock In and Clock Out",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
